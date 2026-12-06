@@ -1,0 +1,9 @@
+me.md
+
+/dist/
+/bin/
+
+.env
+.env.*
+
+/vscode/
