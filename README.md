@@ -2,7 +2,7 @@
 A website uptime monitoring tool that checks whether a website is reachable and reports its HTTP statusand response time
 
 ## Features
-- check a website
+- check a website 
 - Display webesite`s HTTP status
 - Measure and display reponse time in milliseconds
 - Return JSON response from Go 
@@ -20,15 +20,14 @@ A website uptime monitoring tool that checks whether a website is reachable and 
 ## starting
 clone the repo
 ```bash
-git clone https://migz-0day/pulse
+git clone https://migz-0day/pulse.git
 cd pulse
 ```
 start
 ```bash
 go run .
 ```
-open `http://localhost:8080`
-enter website url and click check
+open `http://localhost:8080` enter a website url and click check
 
 ### pulse
 requet body
