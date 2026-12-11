@@ -15,7 +15,7 @@ A website uptime monitoring tool that checks whether a website is reachable and 
 - javaScript
 - Go
 
->[NOTE]
+>[!NOTE]
 i was not able to fix the testing issue
 ## Run locally
 ### requirements
