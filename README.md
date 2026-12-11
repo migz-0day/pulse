@@ -1,5 +1,7 @@
 ## Pulse
-A website uptime monitoring tool that checks whether a website is reachable and reports its HTTP statusand response time
+A website uptime monitoring tool that checks whether a website is reachable and reports its HTTP statusand response time.
+
+![pulse example](./docs/assets/pulsev1.png)
 
 ## Features
 - check a website 
@@ -13,10 +15,13 @@ A website uptime monitoring tool that checks whether a website is reachable and 
 - javaScript
 - Go
 
+>[NOTE]
+i was not able to fix the testing issue
 ## Run locally
 ### requirements
 - Go
 
+<!--
 ## starting
 clone the repo
 ```bash
@@ -28,7 +33,7 @@ start
 go run .
 ```
 open `http://localhost:8080` enter a website url and click check
-
+-->
 ### pulse
 requet body
 ```json
@@ -51,9 +56,3 @@ the response time vary on website network conditions
     "error":"invalid json body"
 }
 ```
-
-![pulse example](./docs/assets/pulsev1.png)
-
-
-
-
